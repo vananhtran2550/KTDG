@@ -1,0 +1,6 @@
+{
+  "name": "EduTest THCS - Hệ Thống Kiểm Tra Đánh Giá Tương Tác",
+  "description": "Nền tảng kiểm tra - đánh giá học sinh THCS chuẩn GDPT 2018 với 4 dạng thức tương tác (Trắc nghiệm, Đúng/Sai, Kéo thả, Điền khuyết), quản lý kết quả và xuất báo cáo Excel cho giáo viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
